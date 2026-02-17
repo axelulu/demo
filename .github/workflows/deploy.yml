@@ -41,9 +41,6 @@ jobs:
       - name: Build frontend
         run: pnpm --filter @demo/frontend build
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
